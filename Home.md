@@ -22,3 +22,9 @@ ispituje je li ostatak pri dijeljenju vrijednosti varijable a sa brojem 2 jednak
 Napomena:
 
 Uvjetni operator zamjenjuje samo oblike if naredbe unutar kojih se ne pojavljuje blok naredbi!
+
+Način rada:
+Uvjetni operator ? : je operator koji prima tri argumenta: uvjet, izraz za slučaj kada je uvjet istinit (true) i izraz za slučaj kada je uvjet lažan (false). Operator ? : izračunava izraz za slučaj kada je uvjet istinit i vraća rezultat tog izraza. Ako je uvjet lažan, operator ? : izračunava izraz za slučaj kada je uvjet lažan i vraća rezultat tog izraza.
+
+Primjeri korištenja:
+
