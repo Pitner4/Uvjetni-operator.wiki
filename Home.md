@@ -27,4 +27,8 @@ Način rada:
 Uvjetni operator ? : je operator koji prima tri argumenta: uvjet, izraz za slučaj kada je uvjet istinit (true) i izraz za slučaj kada je uvjet lažan (false). Operator ? : izračunava izraz za slučaj kada je uvjet istinit i vraća rezultat tog izraza. Ako je uvjet lažan, operator ? : izračunava izraz za slučaj kada je uvjet lažan i vraća rezultat tog izraza.
 
 Primjeri korištenja:
-
+1.Dodjela vrijednosti varijabli na temelju uvjeta:
+2.Ispisivanje poruke na temelju uvjeta:
+3.Uvjetno izvršavanje blokova koda:
+4.Provjeravanje više uvjeta koristeći uvjetni operator:
+5.Kratka sintaksa za jednostavne uvjete:
